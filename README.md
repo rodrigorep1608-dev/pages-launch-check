@@ -6,9 +6,9 @@ Catch three common Cloudflare Pages launch problems before deployment: overlappi
 
 ## Quickstart
 
-From this repository:
-
 ```sh
+git clone https://github.com/rodrigorep1608-dev/pages-launch-check.git
+cd pages-launch-check
 python3 check.py examples/demo --origin https://example.com
 ```
 
@@ -48,4 +48,4 @@ The CI workflow runs the tests and the synthetic demo on Python 3.10–3.13. No 
 
 ## License
 
-Publication does not itself grant an open-source license. A license has not yet been selected.
+[MIT](LICENSE)
